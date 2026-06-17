@@ -799,10 +799,10 @@ with tab4:
     c1, c2 = st.columns(2)
     with c1:
         st.markdown("**Confusion Matrix — Random Forest**")
-        st.image('/mnt/user-data/uploads/confusion_matrix.png', use_container_width=True)
+        st.image('confusion_matrix.png', use_container_width=True)
     with c2:
         st.markdown("**Top 15 Feature Importances**")
-        st.image('/mnt/user-data/uploads/feature_importance.png', use_container_width=True)
+        st.image('feature_importance.png', use_container_width=True)
 
     st.markdown('<div class="section-hdr">Attack Classes Explained</div>', unsafe_allow_html=True)
     attack_info = {
